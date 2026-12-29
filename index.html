@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lift n Fuel by Omni</title>
+<meta name="description" content="Lift n Fuel is an iPhone app that logs your workouts and food and shows how each day went against your goal. Made by Omni Enterprises LLC.">
+<link rel="canonical" href="https://liftnfuel.com/">
+<meta property="og:title" content="Lift n Fuel">
+<meta property="og:description" content="Your lifting and your food in one iPhone app.">
+<meta property="og:url" content="https://liftnfuel.com/">
+<meta property="og:image" content="https://liftnfuel.com/img/icon.png">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo-text.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Archivo Display";src:url(fonts/archivo-display.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--g:#6ECD82;--k:#0D1210;--p:#161D1A;--w:#F2F6F3;--m:#A9B7AF}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:dark;background:var(--k);color:var(--w);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Display",Archivo,"Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.2vw,68px)}h2{font-size:clamp(30px,4.2vw,46px)}h3{font-size:24px}p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:3px}
+.in{max-width:1160px;margin:0 auto;padding-inline:max(5vw,18px)}img{display:block;max-width:100%;height:auto}
+.ph{border:9px solid #050706;border-radius:46px;overflow:hidden;background:#050706}.ph img{width:100%;border-radius:36px}
+:focus-visible{outline:3px solid var(--w);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.hero{background:var(--g);color:#08110B;overflow:hidden}
+.hero nav{display:flex;align-items:center;gap:22px;padding-block:18px;font-weight:600}
+.hero nav b{display:flex;align-items:center;gap:11px;font-size:19px;margin-right:auto}.hero nav b img{width:42px;height:42px;border-radius:10px;border:2px solid #08110B}
+.hero nav a{padding-block:10px;text-decoration:none}.hero nav a:hover{text-decoration:underline}.hero :focus-visible{outline-color:#08110B}
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:4vw;align-items:center}
+.top p{font-size:19px;margin-top:20px;max-width:36ch}.soon{display:inline-block;margin:26px 0 48px;background:#08110B;color:var(--w);border-radius:14px;padding:14px 20px;font-weight:700}
+.pair{display:flex;justify-content:center;height:clamp(420px,50vw,600px);padding-top:26px}
+.pair .ph{width:min(286px,56%);flex:none;align-self:flex-start}.pair .ph+.ph{margin:74px 0 0 -46px;position:relative}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr);gap:0;padding-top:14px}.soon{margin-bottom:14px}.pair{height:440px}.pair .ph{width:min(262px,60%)}}
+@media(max-width:460px){.hero nav{gap:16px;font-size:15px}.hero nav b span{display:none}}
+</style>
+<header class="hero"><div class="in">
+<nav aria-label="Main"><b><img src="img/icon.png" alt="" width="42" height="42"><span>Lift n Fuel</span></b><a href="#app">The app</a><a href="#company">Company</a><a href="#support">Support</a></nav>
+<div class="top"><div><h1>Your lifting and your food in one app</h1>
+<p>Log your sets, log your meals, and see how the day went against your goal.</p><span class="soon">Coming soon to iPhone</span></div>
+<div class="pair"><div class="ph"><img src="img/workout.webp" width="786" height="1704" alt="Workout screen with a bench press, two finished sets and the next weight"></div><div class="ph"><img src="img/meals.webp" width="786" height="1704" alt="Meals screen with calories, protein, carbs and fat against the day's targets"></div></div></div>
+</div></header>
+
+<style>
+#app{padding-block:clamp(52px,7vw,96px)}#app>h2{max-width:18ch}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:clamp(36px,5vw,64px)}
+.crop{background:var(--p);border-radius:28px;height:clamp(300px,36vw,410px);overflow:hidden;display:flex;justify-content:center;padding-top:34px}.crop .ph{width:min(300px,74%);align-self:flex-start}
+.crop.low{padding:0}.crop.low .ph{margin-top:-150px}
+.row dl{margin:0;display:grid;gap:22px}.row dt{font:800 24px/1.1 "Archivo Display",Archivo,sans-serif}.row dd{margin:6px 0 0;color:var(--m)}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}.row .crop{order:-1}}
+</style>
+<main class="in" id="app"><h2>What it does</h2>
+<div class="row"><dl><div><dt>Workouts</dt><dd>Follow a program or build your own. It keeps every set, times your rests and suggests your next weight.</dd></div>
+<div><dt>How-tos</dt><dd>Moves in the library come with a drawn animation and short form cues. Green shows the muscles doing the work.</dd></div></dl>
+<div class="crop low"><div class="ph"><img src="img/howto.webp" width="786" height="1704" alt="Animated bench press guide with form cues"></div></div></div>
+<div class="row"><div class="crop"><div class="ph"><img src="img/progress.webp" width="786" height="1704" alt="Progress screen with a weight trend and weekly average"></div></div>
+<dl><div><dt>Food</dt><dd>Track calories, protein, carbs and fat against your targets. If you fast, set an eating window and get a reminder before it closes.</dd></div>
+<div><dt>Your day</dt><dd>With Apple Health turned on, the daily snapshot compares what you ate with what you burned.</dd></div>
+<div><dt>Progress</dt><dd>See your weight and body fat over any stretch of time, and look back at past workouts.</dd></div></dl></div>
+</main>
+
+<style>
+.priv{background:var(--w);color:#08110B}.priv .in{padding-block:clamp(48px,6vw,84px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:5vw;align-items:end}.priv p+p{margin-top:14px}
+@media(max-width:760px){.priv .in{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<section class="priv"><div class="in"><h2>Your information stays on your iPhone</h2>
+<div><p>Lift n Fuel has no accounts, no ads and no tracking. What you enter is saved on your phone, and we never see it.</p><p><a href="privacy.html">Read the privacy policy</a></p></div></div></section>
+
+<style>
+#company .in{padding-block:clamp(52px,7vw,92px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:5vw}#company p+p{margin-top:14px}
+#company ul{list-style:none;margin:0;padding:0}#company li{padding:14px 0;border-top:1px solid #2C3731}#company li span{display:block;color:var(--m);font-size:15px}
+@media(max-width:760px){#company .in{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section id="company"><div class="in"><div><h2>Made by Omni Enterprises LLC</h2><p style="margin-top:18px">Omni Enterprises LLC is a small company that designs, builds and supports Lift n Fuel.</p><p>Got an idea, a bug or a question? Write to us.</p></div>
+<ul><li><span>Company</span>Omni Enterprises LLC</li><li><span>Formed in</span>Iowa, 2024</li><li><span>Email</span><a href="mailto:dan@liftnfuel.com">dan@liftnfuel.com</a></li></ul></div></section>
+
+<style>
+#support{background:var(--p)}#support .in{padding-block:clamp(48px,6vw,84px)}.qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 5vw;margin-top:34px}.qs p{margin-top:8px;color:var(--m)}
+@media(max-width:760px){.qs{grid-template-columns:minmax(0,1fr)}}
+footer{padding-block:34px;color:var(--m);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:10px 26px}footer p{flex-basis:100%;max-width:80ch}
+</style>
+<section id="support"><div class="in"><h2>Support</h2><div class="qs">
+<div><h3>Apple Health shows no activity</h3><p>On your iPhone, open Settings, Health, Data Access &amp; Devices, then Lift n Fuel. Turn on Active Energy and Exercise Minutes, and reopen the app.</p></div>
+<div><h3>Rest timer alerts don't arrive</h3><p>Open Settings, Notifications, then Lift n Fuel, and allow notifications.</p></div>
+<div><h3>Moving to a new phone</h3><p>In the app, open Setup and tap Back up my data. Save the file, then restore it on the new phone.</p></div>
+<div><h3>Delete everything</h3><p>In the app, open Setup, Timer &amp; app, Erase all data. Deleting the app also removes it.</p></div>
+</div><p style="margin-top:34px">Still stuck? Email <a href="mailto:dan@liftnfuel.com">dan@liftnfuel.com</a> with your iPhone model and what happened.</p></div></section>
+<footer><div class="in"><span>© 2026 Omni Enterprises LLC</span><a href="privacy.html">Privacy policy</a><a href="#support">Support</a><p>Lift n Fuel gives general fitness information, not medical advice. iPhone and Apple Health are trademarks of Apple Inc. App screens show sample data.</p></div></footer>
+</body></html>
